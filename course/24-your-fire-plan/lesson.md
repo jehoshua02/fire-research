@@ -161,3 +161,7 @@ Fill this in. That's your plan. Everything else is execution.
 - Step 4: Choose a strategy mix that fits your personality and situation
 - Step 5: Automate everything and be patient
 - FIRE is a marathon — the journey has value, not just the destination
+
+---
+
+[← Answers 23](../23-healthcare/answers.md) | [Exercises 24 →](exercises.md)

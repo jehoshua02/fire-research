@@ -9,3 +9,7 @@
 **4.** $4,000/year at 7% for 25 years is approximately **$270,000–$300,000** (using compound interest on regular contributions). This is a meaningful healthcare reserve. The strategy of not spending the HSA now and letting it compound works because healthcare costs are highest in later life — so building a large fund during your earning years pays off when you actually need it most. If Jordan spent the HSA every year, it would stay near zero and never compound. By paying out of pocket now (while income is high enough to absorb it) and letting the HSA grow, Jordan creates a large tax-free healthcare fund for retirement.
 
 **5.** The Barista FIRE healthcare solution: work part-time (20–25 hours/week) at a company that offers health insurance to part-time employees (Starbucks, Whole Foods, Costco, REI, etc.). The employer subsidizes health insurance, which can be far cheaper than buying individual ACA coverage. Some early retirees choose this even when they don't financially need the income because: (1) the health insurance savings are real and significant, (2) having some structure and social interaction eases the transition to retirement, (3) low-stress part-time work can be enjoyable compared to a high-pressure career, and (4) working a little reduces portfolio withdrawals, letting investments continue to grow.
+
+---
+
+[← Exercises 23](exercises.md) | [Lesson 24 →](../24-your-fire-plan/lesson.md)

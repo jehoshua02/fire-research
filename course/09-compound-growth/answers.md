@@ -63,3 +63,7 @@ Estimate: $1,000 × 2^4 = $16,000 (actual answer is about $21,700)
 Maya ends up with roughly **twice** what Liam has — from the same $1,000, just 10 years earlier.
 
 Those 10 years didn't just add a little. They added an entire extra doubling cycle. Starting early doesn't just help — it multiplies everything.
+
+---
+
+[← Exercises 09](exercises.md) | [Lesson 10 →](../10-taxes/lesson.md)

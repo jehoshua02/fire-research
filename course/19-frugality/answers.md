@@ -14,3 +14,7 @@
 These three alone save $1,080/month = **$12,960/year**. The coffee ($150) and dining out ($200) are worth looking at second, but the top three changes dwarf them. The streaming service ($15) is so small it barely matters.
 
 **5.** Personal answer. Look for the student identifying a genuine distinction between things that bring real value (energy, relationships, skills, joy) vs. things that are habit, social pressure, or just there. There's no wrong specific answer — the skill being practiced is self-awareness about spending.
+
+---
+
+[← Exercises 19](exercises.md) | [Lesson 20 →](../20-income-stacking/lesson.md)

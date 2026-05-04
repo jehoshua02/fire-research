@@ -44,3 +44,7 @@ Key insight: all three earn zero *growth* except the savings account. But safety
 - Bank keeps: $16 − $4 = **$12 profit**
 
 Fair or unfair? It depends on how you look at it. The bank is doing real work: finding borrowers, checking if they'll repay, managing risk if they don't. You take no risk and do no work — you just deposited the money. Getting $4 for doing nothing is actually pretty good. The bank earns more because it's taking the risk that the borrower won't pay back.
+
+---
+
+[← Exercises 06](exercises.md) | [Lesson 07 →](../07-inflation/lesson.md)

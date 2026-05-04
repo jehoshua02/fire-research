@@ -79,3 +79,7 @@ These accounts don't change *what* you invest in — you can still buy the same 
 Compare investing $10,000 in a taxable account vs. a Roth IRA. In a taxable account, you owe taxes on dividends and capital gains every year. In a Roth IRA, all of that growth is tax-free — forever. Over 30 years, the difference can be hundreds of thousands of dollars.
 
 The government set up these accounts as an incentive. Using them isn't gaming the system — it's exactly what they're designed for.
+
+---
+
+[← Answers 15](../15-index-funds/answers.md) | [Exercises 16 →](exercises.md)

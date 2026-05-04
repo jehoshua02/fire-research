@@ -36,3 +36,7 @@ What to do instead:
 - Put long-term savings into investments that can outpace inflation (covered in Lessons 08-09)
 
 Saving is step one. Making that money grow faster than inflation is step two.
+
+---
+
+[← Exercises 07](exercises.md) | [Lesson 08 →](../08-investing/lesson.md)

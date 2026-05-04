@@ -119,3 +119,7 @@ Freedom. Options. A life chosen on purpose.
 - Survivorship bias means FIRE success stories are not typical — plan with realistic buffers
 - FIRE isn't for everyone, and that's genuinely okay
 - The real goal is freedom and options — the number is just a milestone
+
+---
+
+[← Answers 24](../24-your-fire-plan/answers.md) | [Exercises 25 →](exercises.md)

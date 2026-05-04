@@ -79,3 +79,7 @@ If you're just starting out, don't aim for 70% on day one. Here's a progression 
 4. Push toward 40-50% over time
 
 Even moving from 10% to 30% savings rate cuts 23 years off your career. That's worth a lot of effort.
+
+---
+
+[← Answers 13](../13-fi-number/answers.md) | [Exercises 14 →](exercises.md)

@@ -30,3 +30,7 @@ Yes, actually — if everyone consistently agreed. The key ingredients for somet
 **5.** (Open-ended — no single right answer)
 
 The goal is recognizing that "value" is everywhere: helping someone, making something, doing a task. The follow-up about barter forces you to think concretely about what you'd actually trade. If you cleaned your room and wanted pizza, you'd have to find a pizza maker who wanted a clean room — right now. Money lets you decouple the timing and the match. That's its whole superpower.
+
+---
+
+[← Exercises 01](exercises.md) | [Lesson 02 →](../02-earning-money/lesson.md)

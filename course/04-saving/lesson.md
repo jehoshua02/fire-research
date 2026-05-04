@@ -97,3 +97,7 @@ A higher savings rate means you're building the gap faster. The gap is everythin
 - Saving matters because it gives you options, security, and eventually freedom
 - Pay yourself first: save before you spend, not after
 - Your savings rate matters more than your income
+
+---
+
+[← Answers 03](../03-spending-money/answers.md) | [Exercises 04 →](exercises.md)

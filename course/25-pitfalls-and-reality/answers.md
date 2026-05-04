@@ -9,3 +9,7 @@
 **4.** The question reveals that this person has focused entirely on the financial destination without thinking about what comes after. Their FIRE plan is to escape something (a job, financial stress) rather than to run toward something specific. A better-prepared early retiree would have, before retiring: identified projects or pursuits that energize them (creative work, travel, community, building something), built relationships and community that don't depend on their workplace, tested retirement-like activities during weekends and vacations to see what actually fills time well, and developed a flexible identity that isn't "I am my job." The financial plan is the easy part. The life plan is harder and more important.
 
 **5.** Personal answer. Look for genuine reasoning rather than a "correct" answer. A strong response might argue that FI is valuable even without RE because it gives you negotiating power at work, the ability to take career risks, freedom to help others, and protection against life's surprises. Or a thoughtful student might push back: "I'd rather earn more and live fully than optimize for a number I might not need." Both are valid. The important thing is the student can articulate what freedom would actually mean to them — not just abstractly, but concretely ("I'd want to spend a year learning music," "I'd want to volunteer in my community," "I'd start my own business"). Connecting freedom to specific things you care about is the point of the whole course.
+
+---
+
+[← Exercises 25](exercises.md)

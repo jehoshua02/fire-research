@@ -92,3 +92,7 @@ The point isn't to pick a label — it's to **know what you actually want**, the
 - **Barista FIRE:** Partial retirement, part-time work, solves healthcare
 - **Coast FIRE:** Save big early, stop saving, let growth do the rest
 - Mix and match based on your personality and life goals
+
+---
+
+[← Answers 17](../17-four-percent-rule/answers.md) | [Exercises 18 →](exercises.md)

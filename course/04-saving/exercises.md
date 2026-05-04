@@ -13,3 +13,7 @@
    - Your favorite artist announces a surprise concert next week
 
 **5.** Someone says: "I'll start saving when I earn more money." What's the problem with waiting? Use the idea of savings rate in your answer.
+
+---
+
+[← Lesson 04](lesson.md) | [Answers 04 →](answers.md)

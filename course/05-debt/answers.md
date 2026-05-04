@@ -47,3 +47,7 @@ Better move: save up for the phone, or buy a less expensive model outright.
 Because **minimum payments maximize interest revenue** for the company. If you pay the full balance, they make nothing on interest. If you pay the minimum, you carry a balance for months or years — and every month that balance exists, they collect interest.
 
 Credit card companies are not your friend when it comes to minimum payments. The minimum is the legally required amount they have to accept — it's calculated to keep you in debt as long as possible. Always pay the full balance if you can. If you can't, pay as much above the minimum as possible to reduce the time you owe and the total interest paid.
+
+---
+
+[← Exercises 05](exercises.md) | [Lesson 06 →](../06-banks-and-bank-accounts/lesson.md)

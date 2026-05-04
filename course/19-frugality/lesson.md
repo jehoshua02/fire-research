@@ -81,3 +81,7 @@ The real lesson: **cut ruthlessly on things you don't care about. Spend freely o
 - Small cuts help a little; big cuts change everything
 - The latte myth blames the wrong things — focus on big expenses
 - Spend freely on what you love; cut ruthlessly on what you don't
+
+---
+
+[← Answers 18](../18-fire-variants/answers.md) | [Exercises 19 →](exercises.md)

@@ -38,3 +38,7 @@ Pay for the bike repair, then **rebuild the fund**. That's the full cycle: save 
 The savings rate doesn't depend on income — it depends on the gap between earning and spending. If you spend everything you earn now, you'll almost certainly spend everything you earn later too. Income often rises, but so does spending (this is called lifestyle inflation). People who wait to save rarely start when they earn more; they just find more ways to spend more.
 
 Starting now with a 10% savings rate on $50/month builds the habit. That same habit applied to $5,000/month later is what actually creates wealth. The dollar amount starts small. The habit is the real thing you're building.
+
+---
+
+[← Exercises 04](exercises.md) | [Lesson 05 →](../05-debt/lesson.md)

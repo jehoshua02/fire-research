@@ -10,3 +10,7 @@ After raise: income = $70,000, expenses still $48,000, savings = $22,000. Saving
 **4.** Before side hustle: $3,500 - $2,800 = $700 saved/month. After: income = $3,900, expenses = $3,100. Savings = **$800/month**. Jordan only kept $100 extra out of $400 earned — lifestyle inflation ate 75% of the gain. Jordan should have kept expenses at $2,800 and invested the full $400/month extra, growing savings to $1,100/month. That's a $400/month difference that compounds dramatically over decades.
 
 **5.** The argument has real merit: spending is in your control. You can decide not to buy things. Income depends on external factors — employers, markets, clients. So it's true that cuts are more reliable in the short term. The counter-argument (which is stronger): the control argument ignores that spending has a hard floor. No matter how much control you have, you can't spend less than zero. Income has no ceiling — with the right skills, career moves, or business, it can grow without limit. Relying entirely on cuts means you've already accepted a finite upper bound on your savings. The best approach uses both, but income growth has more long-term upside.
+
+---
+
+[← Exercises 20](exercises.md) | [Lesson 21 →](../21-real-estate/lesson.md)

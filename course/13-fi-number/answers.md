@@ -38,3 +38,7 @@ FI numbers:
 Person B has the lower FI number by $1,500,000.
 
 Person B will almost certainly reach FI sooner. Despite earning half as much, Person B only needs a third of the portfolio — and saves $30,000/year vs Person A's $30,000/year (same savings amount, but B needs far less). This illustrates the core FIRE insight: spending is the most powerful lever, often more powerful than income.
+
+---
+
+[← Exercises 13](exercises.md) | [Lesson 14 →](../14-savings-rate/lesson.md)

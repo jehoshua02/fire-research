@@ -104,3 +104,7 @@ Healthcare in early retirement is solvable — it just requires planning. Ignori
 - Barista FIRE (part-time job with benefits) is a practical healthcare solution
 - HSAs offer triple tax advantages and are ideal for building a long-term healthcare reserve
 - Healthcare in early retirement is solvable — plan for it early
+
+---
+
+[← Answers 22](../22-geographic-arbitrage/answers.md) | [Exercises 23 →](exercises.md)

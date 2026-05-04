@@ -9,3 +9,7 @@
 **4.** Taylor currently spends $60,000/year and is considering cutting expenses to $45,000/year. How much does this change Taylor's FI number? How does it affect the *amount Taylor needs to invest* each year to reach FI?
 
 **5.** Two people both want to retire early. Person A earns $120,000/year but spends $90,000/year. Person B earns $60,000/year but spends $30,000/year. Who has the lower FI number? Who do you think will reach FI sooner, and why?
+
+---
+
+[← Lesson 13](lesson.md) | [Answers 13 →](answers.md)

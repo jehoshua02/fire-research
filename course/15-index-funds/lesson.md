@@ -62,3 +62,7 @@ Buy a broad index fund. Keep buying it over time. Don't sell when the market dro
 This is called **passive investing**, and it has outperformed most active strategies over long time horizons. The hardest part isn't the strategy — it's resisting the urge to tinker when markets get scary.
 
 The FIRE community's typical advice: pick a simple, low-cost index fund and automate your contributions. Then largely ignore it for decades.
+
+---
+
+[← Answers 14](../14-savings-rate/answers.md) | [Exercises 15 →](exercises.md)

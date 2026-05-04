@@ -36,3 +36,7 @@ Example 1 — Reduce spending in down years: If the market drops 30%, temporaril
 Example 2 — Part-time work during downturns: Pick up freelance work, consulting, or a part-time job during a market downturn. Even $10,000-$15,000/year in income during a bad stretch means you withdraw far less from your portfolio, protecting your long-term balance. Many early retirees have marketable skills and find occasional work enjoyable anyway.
 
 Either adjustment can turn a potentially failing portfolio into a surviving one. This is why most FIRE researchers say the real-world failure rate of a 4% withdrawal is lower than the theoretical models suggest — because real humans adapt.
+
+---
+
+[← Exercises 17](exercises.md) | [Lesson 18 →](../18-fire-variants/lesson.md)

@@ -15,3 +15,7 @@
 - $80/month gym (never go)
 
 **5.** Think of one thing you spend money on (or would spend money on) that genuinely improves your life and you'd keep even on a tight budget. Then think of one thing that doesn't actually matter to you. What's the difference between them?
+
+---
+
+[← Lesson 19](lesson.md) | [Answers 19 →](answers.md)

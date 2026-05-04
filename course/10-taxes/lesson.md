@@ -95,3 +95,7 @@ The key ideas:
 - Investing gets special tax treatment — another reason it matters
 
 Taxes are one of the biggest expenses in most adults' lives. The people who understand them early have a real advantage.
+
+---
+
+[← Answers 09](../09-compound-growth/answers.md) | [Exercises 10 →](exercises.md)

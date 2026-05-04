@@ -13,3 +13,7 @@
 **4.** Your friend wants to borrow money from a payday loan place to buy the new iPhone. The loan is $800 and the fee is $120 — due in two weeks. Explain what the real cost of this phone is, and why this is a bad idea.
 
 **5.** Why do you think credit card companies encourage you to pay the minimum payment instead of the full balance each month?
+
+---
+
+[← Lesson 05](lesson.md) | [Answers 05 →](answers.md)

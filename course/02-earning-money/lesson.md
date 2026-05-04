@@ -66,3 +66,7 @@ You probably won't earn much at 13, and that's fine. But the habits you build no
 - Main types: wages (hourly), salary (yearly), tips (variable), allowance
 - Different work pays differently based on skill, demand, responsibility, and difficulty
 - Your income will grow as your skills and options grow
+
+---
+
+[← Answers 01](../01-what-is-money/answers.md) | [Exercises 02 →](exercises.md)

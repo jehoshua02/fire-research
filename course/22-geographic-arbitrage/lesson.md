@@ -110,3 +110,7 @@ You also don't have to commit permanently. Many people do geo-arb for 3–5 year
 - Remote work is the key enabler for most geographic arbitrage
 - Real trade-offs exist: family distance, culture, language, visas, social life
 - It's a spectrum — you can do it for a few years or forever
+
+---
+
+[← Answers 21](../21-real-estate/answers.md) | [Exercises 22 →](exercises.md)

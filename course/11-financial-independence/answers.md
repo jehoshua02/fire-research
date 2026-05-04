@@ -19,3 +19,7 @@ Because income alone doesn't tell you anything about expenses or investments. If
 **5. Personal reflection.**
 
 No single right answer. The goal is to think concretely: Would you still work? Would you work less? Pursue something you love but that doesn't pay well? Travel? This question is worth returning to throughout the course — your answer shapes your FI target.
+
+---
+
+[← Exercises 11](exercises.md) | [Lesson 12 →](../12-what-is-fire/lesson.md)

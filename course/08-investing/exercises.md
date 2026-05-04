@@ -30,3 +30,7 @@ Is this totally wrong, partially right, or totally right? Explain what's accurat
 a) You need to be rich to start investing.
 b) Bonds are riskier than stocks.
 c) Higher potential returns always come with higher risk.
+
+---
+
+[← Lesson 08](lesson.md) | [Answers 08 →](answers.md)

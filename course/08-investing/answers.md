@@ -46,3 +46,7 @@ It's the opposite. Bonds are generally safer — they offer fixed, predictable r
 
 **c) Higher potential returns always come with higher risk. — TRUE.**
 This is one of the core rules of investing. If something promises a great return with zero risk, be very suspicious — that's usually a scam. Legitimate higher returns always come with the possibility of higher losses.
+
+---
+
+[← Exercises 08](exercises.md) | [Lesson 09 →](../09-compound-growth/lesson.md)

@@ -85,3 +85,7 @@ Three reasons:
 Banks are middlemen between people who have extra money and people who need to borrow it. You benefit by keeping your money safe and earning a little interest. In exchange, the bank gets to use your money to run its business.
 
 It's not a charity — banks make money off you. But used right, a bank account is one of the most basic and useful financial tools you have.
+
+---
+
+[← Answers 05](../05-debt/answers.md) | [Exercises 06 →](exercises.md)

@@ -9,3 +9,7 @@
 **4.** "Fat FIRE is better than Lean FIRE because more money is always better." Do you agree or disagree? Explain your reasoning.
 
 **5.** Think about your own personality and what matters to you. Which FIRE variant sounds most appealing and why? There's no right answer — just be honest.
+
+---
+
+[← Lesson 18](lesson.md) | [Answers 18 →](answers.md)
