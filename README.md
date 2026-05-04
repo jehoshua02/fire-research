@@ -4,5 +4,7 @@ Research project exploring paths to financial independence and early retirement.
 
 ## Structure
 
-- `research/` — Knowledge base of concepts, strategies, sources, and critiques. See [research/README.md](research/README.md) for navigation.
-- `project/` — Task tracking ([Quarry workflow](https://github.com/jehoshua02/fire-research/tree/main/project)).
+- `concepts/` — Foundational knowledge. See [concepts/README.md](concepts/README.md) for details.
+- `strategies/` — One file per FIRE strategy with pros/cons and sources.
+- `sources.md` — Bibliography and source index.
+- `pitfalls.md` — Common failures, criticisms, and risks.
