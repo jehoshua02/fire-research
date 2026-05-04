@@ -19,3 +19,7 @@ Lean FIRE means living with low expenses after retirement — a frugal, minimali
 **5. Response to "FIRE is only for rich people."**
 
 Sample answer: FIRE isn't about how much you earn, it's about how much of what you earn you keep. Mr. Money Mustache did it on a regular salary. The FIRE formula is the same whether you make $40,000 or $400,000 — it's your savings rate that determines your timeline. Also, "retiring early" doesn't mean quitting all activity and doing nothing — most FIRE people stay active, pursue projects, and often do meaningful work. They just do it on their own terms, not because a bill is due.
+
+---
+
+[← Exercises 12](exercises.md) | [Lesson 13 →](../13-fi-number/lesson.md)

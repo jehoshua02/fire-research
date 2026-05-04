@@ -72,3 +72,7 @@ Step 3: Multiply by 25.
 That's your number.
 
 If you're 13 and don't know your expenses yet, use a hypothetical. What kind of life do you want to live? Look up average costs for that lifestyle. Play with the math. The numbers will get clearer as you get older.
+
+---
+
+[← Answers 12](../12-what-is-fire/answers.md) | [Exercises 13 →](exercises.md)

@@ -9,3 +9,7 @@
 **4.** Explain the difference between "Lean FIRE" and "Fat FIRE." Which would require a higher FI number, and why?
 
 **5.** Someone says: "FIRE is only for rich people or people who hate fun." Write a 3-4 sentence response disagreeing with this, using what you learned in this lesson.
+
+---
+
+[← Lesson 12](lesson.md) | [Answers 12 →](answers.md)

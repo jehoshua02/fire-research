@@ -130,3 +130,7 @@ Many FIRE people use both: index funds as the foundation, real estate as an addi
 - Real estate is not passive — it's a business with real time and skill requirements
 - Property managers reduce your work but reduce your cash flow too
 - Real estate works great for some people and terribly for others — know yourself
+
+---
+
+[← Answers 20](../20-income-stacking/answers.md) | [Exercises 21 →](exercises.md)

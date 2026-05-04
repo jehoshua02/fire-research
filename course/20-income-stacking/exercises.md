@@ -9,3 +9,7 @@
 **4.** Jordan earns $3,500/month and spends $2,800/month. Jordan starts a weekend dog-walking side hustle and earns $400/month extra — but also moves to a nicer apartment that costs $300/month more. What happened to Jordan's monthly savings? What should Jordan have done instead?
 
 **5.** "Cutting expenses is more reliable than growing income because you can always control your spending." Is this argument stronger or weaker than it first appears? What's the strongest counter-argument?
+
+---
+
+[← Lesson 20](lesson.md) | [Answers 20 →](answers.md)

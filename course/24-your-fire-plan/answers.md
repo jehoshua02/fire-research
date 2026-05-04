@@ -18,3 +18,7 @@
 Real estate isn't needed — a disciplined index fund approach at 40%+ savings rate can reach FI by 50 starting in the mid-20s.
 
 **5.** Personal answer — the point is practicing the actual calculation and confronting the gap. A good answer shows the student engaged with the math and reflected on what levers they could pull, not just that they filled it out. The emotional response is valid input: feeling overwhelmed might mean the target is too high; feeling motivated is a good sign. "What would change it?" should point toward savings rate improvements (income or spending changes).
+
+---
+
+[← Exercises 24](exercises.md) | [Lesson 25 →](../25-pitfalls-and-reality/lesson.md)

@@ -76,3 +76,7 @@ The US Federal Reserve (the country's central bank) tries to keep inflation arou
 Inflation means your money loses purchasing power over time. A dollar today buys more than a dollar will 10 years from now. Cash sitting still actually goes *backward*.
 
 The lesson: don't just save money — make it grow. That starts with understanding what investing is.
+
+---
+
+[← Answers 06](../06-banks-and-bank-accounts/answers.md) | [Exercises 07 →](exercises.md)

@@ -9,3 +9,7 @@
 **4.** Explain "sequence of returns risk" in your own words. Why does it matter more for someone who just retired than for someone who still has 20 years until retirement?
 
 **5.** The 4% rule assumes rigid withdrawals every year. How does flexibility reduce the risk of running out of money? Give two specific examples of how a retiree could be flexible.
+
+---
+
+[← Lesson 17](lesson.md) | [Answers 17 →](answers.md)

@@ -9,3 +9,7 @@
 **4.** Someone asks: "If I hit my FI number and retire at 38, what am I going to do all day?" What does this question reveal about their FIRE plan? What would a better-prepared early retiree have figured out before retiring?
 
 **5.** Do you think financial independence (having the option to not work) is worth pursuing even if you never actually retire early? Why or why not? What would you want the freedom to do if money weren't a constraint?
+
+---
+
+[← Lesson 25](lesson.md) | [Answers 25 →](answers.md)

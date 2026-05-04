@@ -9,3 +9,7 @@
 **4.** Someone says, "I make $200,000 a year, so I must be close to financial independence." Why might this not be true?
 
 **5.** Think about your own life. What would you do differently if work were optional — if you were financially independent starting today?
+
+---
+
+[← Lesson 11](lesson.md) | [Answers 11 →](answers.md)

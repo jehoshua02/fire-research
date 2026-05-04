@@ -9,3 +9,7 @@
 **4.** Jordan is 30, earns $90,000/year, and is on a High Deductible Health Plan. Jordan contributes $4,000/year to an HSA and invests the entire balance (instead of spending it on healthcare). Jordan pays medical bills out of pocket. At 7% growth, roughly how much will the HSA have after 25 years? Why might this be a better strategy than just spending HSA money as you go?
 
 **5.** What is the "Barista FIRE healthcare solution" and why do some early retirees choose it even when they don't need the money?
+
+---
+
+[← Lesson 23](lesson.md) | [Answers 23 →](answers.md)

@@ -54,3 +54,7 @@ So money isn't magic. It's a shared story that makes trading way easier. And as 
 - Barter came first, but it was clunky
 - Money evolved: shells → gold → coins → paper → digital
 - The dollar in your pocket is worth something because everyone agrees it is
+
+---
+
+[Exercises 01 →](exercises.md)

@@ -9,3 +9,7 @@
 **4.** Explain the "double effect" of increasing your savings rate in your own words. Give a concrete example with numbers.
 
 **5.** A friend says: "I'll just earn more money and my savings rate doesn't matter." Write a short response explaining why this reasoning is flawed, using what you learned in this lesson.
+
+---
+
+[← Lesson 14](lesson.md) | [Answers 14 →](answers.md)

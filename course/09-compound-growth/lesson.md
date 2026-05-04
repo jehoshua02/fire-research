@@ -90,3 +90,7 @@ Compound growth is a tool. Pointed toward investing, it's your best friend. Poin
 Compound growth means your earnings earn earnings. The snowball gets bigger as it rolls. Time is the key ingredient — the longer your money rolls, the more unstoppable it becomes.
 
 At 13 years old, you have something most adults wish they could buy: **time**. Every year you wait is a year of compounding you lose forever. Every year you start early is a year that multiplies everything that comes after it.
+
+---
+
+[← Answers 08](../08-investing/answers.md) | [Exercises 09 →](exercises.md)

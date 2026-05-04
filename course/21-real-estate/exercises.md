@@ -9,3 +9,7 @@
 **4.** Someone says "rental income is totally passive — you just collect checks." What's wrong with this claim? What would make it *more* passive (and what's the trade-off)?
 
 **5.** Compare real estate investing to index fund investing. Give one advantage of each that the other doesn't have. Which sounds more appealing to you personally, and why?
+
+---
+
+[← Lesson 21](lesson.md) | [Answers 21 →](answers.md)

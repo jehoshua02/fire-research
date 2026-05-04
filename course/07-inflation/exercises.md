@@ -23,3 +23,7 @@ Are you actually getting richer, staying even, or getting poorer? Explain in one
 **5.** Someone says: "I don't need to invest. I just keep my birthday money and lawn mowing cash in a jar. After 10 years I'll have a good chunk saved up."
 
 What's wrong with this plan, and what would you tell them to do differently?
+
+---
+
+[← Lesson 07](lesson.md) | [Answers 07 →](answers.md)

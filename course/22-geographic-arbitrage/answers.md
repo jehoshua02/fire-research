@@ -12,3 +12,7 @@
 - **Visa/legal complexity.** Dealbreaker for: someone who values simplicity and hates bureaucracy. Not a dealbreaker for: someone organized and research-oriented who enjoys figuring out systems.
 
 **5.** Personal answer. Look for honesty and self-awareness. A good answer acknowledges real trade-offs (not just "sounds amazing" or "sounds terrible") and connects the decision to what the student actually values — family closeness, adventure, comfort, stability, etc.
+
+---
+
+[← Exercises 22](exercises.md) | [Lesson 23 →](../23-healthcare/lesson.md)

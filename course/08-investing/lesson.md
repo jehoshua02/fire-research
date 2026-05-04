@@ -81,3 +81,7 @@ You also don't have to pick individual stocks (that's hard even for professional
 Investing is how you get your money to work instead of just sitting there losing ground to inflation. Stocks mean owning pieces of companies. Bonds mean lending money. Both beat leaving cash in a jar.
 
 The earlier you start, the longer your money has to grow — and time is the biggest advantage a teenager has over everyone else.
+
+---
+
+[← Answers 07](../07-inflation/answers.md) | [Exercises 08 →](exercises.md)

@@ -89,3 +89,7 @@ The FIRE community most commonly uses the 4% rule as a starting point, with the 
 - Flexibility — spending less in bad years — makes any withdrawal rate more durable.
 
 You now have the core framework of FIRE: know your expenses, build to 25× (or 29×), invest in low-cost index funds in tax-advantaged accounts, and withdraw at 4% (or 3.5%). That's the whole system.
+
+---
+
+[← Answers 16](../16-tax-advantaged-accounts/answers.md) | [Exercises 17 →](exercises.md)

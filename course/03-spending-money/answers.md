@@ -50,3 +50,7 @@ The problem is that this only stops you from *overdrafting* — it doesn't help 
 - Snacks: stop buying
 
 This is the important lesson: needs have a floor. You can reduce your grocery bill by cooking more at home, buying store brands, or meal planning — but you can't cut it to zero. Wants can go to zero. That's why cutting wants is usually the first move when money is tight.
+
+---
+
+[← Exercises 03](exercises.md) | [Lesson 04 →](../04-saving/lesson.md)

@@ -106,3 +106,7 @@ One useful framework: when you get a raise or extra income, let yourself spend 1
 - The no-ceiling principle: income growth is asymmetric on the upside
 - Lifestyle inflation kills the benefit of earning more — keep expenses flat when income rises
 - Route extra income to investments before you have a chance to spend it
+
+---
+
+[← Answers 19](../19-frugality/answers.md) | [Exercises 20 →](exercises.md)

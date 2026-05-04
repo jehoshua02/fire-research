@@ -35,3 +35,7 @@ c) Is it still worth mowing the lawns? Why?
 ---
 
 **5.** Why might the government give lower tax rates on investment profits (capital gains) compared to regular income from a job? Think about what the government wants people to do with their money.
+
+---
+
+[← Lesson 10](lesson.md) | [Answers 10 →](answers.md)

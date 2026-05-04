@@ -9,3 +9,7 @@
 **4.** The S&P 500 dropped 30% in March 2020 due to COVID panic — then recovered fully and hit all-time highs within a year. What does this suggest about the strategy of selling your index funds when the market crashes?
 
 **5.** Look up VTI or VOO online (or ask an adult to help). What is the current expense ratio? How many companies does it hold? What has its average annual return been over the last 10 years?
+
+---
+
+[← Lesson 15](lesson.md) | [Answers 15 →](answers.md)

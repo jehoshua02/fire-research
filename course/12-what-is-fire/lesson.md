@@ -54,3 +54,7 @@ Over time, the community has developed different versions to fit different lifes
 - **Coast FIRE** — You've invested enough that you just let it grow without adding more; you still work but only to cover current expenses
 
 You don't have to pick one flavor right now. Understanding that they exist shows how flexible the FIRE concept really is.
+
+---
+
+[← Answers 11](../11-financial-independence/answers.md) | [Exercises 12 →](exercises.md)

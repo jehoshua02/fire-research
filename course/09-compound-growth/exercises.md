@@ -43,3 +43,7 @@ Using the Rule of 72, roughly how long until that debt doubles to $600? What wou
 Both leave the money alone until age 64.
 
 Using the Rule of 72, how many times does Maya's money double? How many times does Liam's? Estimate both ending balances (each doubling roughly doubles the amount).
+
+---
+
+[← Lesson 09](lesson.md) | [Answers 09 →](answers.md)

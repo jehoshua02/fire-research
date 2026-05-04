@@ -9,3 +9,7 @@
 **4.** Design a simple FIRE strategy for this person: Casey earns $70,000/year, currently saves 15%, likes their job okay but doesn't love it, has no interest in managing rental properties, and wants to retire around age 50. What are the 2–3 most impactful changes Casey could make? (There's no single right answer — reason through it.)
 
 **5.** Fill in the "Your Plan on One Page" table from the lesson as best you can — either with real numbers (if you have income/expenses) or with hypothetical numbers for a future version of yourself at age 25. What does seeing the gap between current assets and FI number make you feel? What would change it?
+
+---
+
+[← Lesson 24](lesson.md) | [Answers 24 →](answers.md)

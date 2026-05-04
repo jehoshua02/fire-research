@@ -9,3 +9,7 @@
 **4.** List the recommended order of operations for filling tax-advantaged accounts. Why does the employer 401(k) match come first?
 
 **5.** Someone says: "I don't need to worry about special accounts — I'll just invest in a regular brokerage account." What are they missing? What does using tax-advantaged accounts actually cost them in the long run?
+
+---
+
+[← Lesson 16](lesson.md) | [Answers 16 →](answers.md)

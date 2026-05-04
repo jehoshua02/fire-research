@@ -65,3 +65,7 @@ The government generally wants people to invest — because investment drives ec
 By taxing investment profits at a lower rate than regular wages, the government is creating an incentive: "invest your money, and we'll be easier on you at tax time." It's a deliberate policy choice to encourage long-term investing over short-term spending.
 
 This is also one of the reasons wealthy people — who hold a lot of investments — often pay lower *effective* tax rates than people who earn most of their money from wages. It's a controversial feature of the tax system, but understanding it helps you use it to your own advantage.
+
+---
+
+[← Exercises 10](exercises.md) | [Lesson 11 →](../11-financial-independence/lesson.md)

@@ -9,3 +9,7 @@
 **4.** A restaurant server earns $4/hour in base wages but makes $80 in tips on a busy Friday night. A factory worker earns $18/hour with no tips. Who earns more in a single 5-hour shift? Which income is more predictable? Why might predictability matter?
 
 **5.** Why do you think a surgeon earns more than a cashier? List at least two reasons from the lesson, and then add one reason of your own.
+
+---
+
+[← Lesson 02](lesson.md) | [Answers 02 →](answers.md)

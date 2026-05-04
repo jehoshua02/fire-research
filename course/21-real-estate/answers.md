@@ -9,3 +9,7 @@
 **4.** The claim is overstated. Landlords screen tenants, handle lease signings, respond to maintenance requests, deal with late rent, manage vacancies, oversee repairs, and navigate legal issues — none of which is "just collecting checks." Hiring a property manager makes it more passive (they handle day-to-day operations), but it costs 8–12% of rent. On Sam's $1,800 rent, that's $144–$216/month — potentially wiping out most or all of the cash flow. More passive = less profitable. You're trading time for money either way.
 
 **5.** Real estate advantage index funds don't have: **leverage** — you can control a large asset with a small down payment, amplifying returns in ways a straight stock purchase can't. Index fund advantage real estate doesn't have: **liquidity and simplicity** — you can buy or sell any amount instantly, with no tenants, no maintenance, no paperwork, and no concentration risk. Personal preference is a valid answer either way — the key is understanding the real trade-offs, not just picking what sounds exciting.
+
+---
+
+[← Exercises 21](exercises.md) | [Lesson 22 →](../22-geographic-arbitrage/lesson.md)

@@ -9,3 +9,7 @@
 **4.** List three genuine trade-offs of moving abroad for geographic arbitrage. For each, describe one type of person for whom that trade-off would be a dealbreaker and one type for whom it wouldn't matter much.
 
 **5.** Do you think you'd ever consider living abroad temporarily to accelerate your financial independence timeline? What would make it worth it or not worth it to you specifically?
+
+---
+
+[← Lesson 22](lesson.md) | [Answers 22 →](answers.md)

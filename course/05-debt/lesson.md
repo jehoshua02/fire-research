@@ -91,3 +91,7 @@ You'll encounter debt eventually. Knowing how it works — especially how intere
 - Bad debt: money owed on things that are gone or losing value (credit cards, payday loans)
 - Good debt: borrowing that helps build something worth more than the cost (sometimes mortgages, some student loans)
 - For now: avoid debt by saving first
+
+---
+
+[← Answers 04](../04-saving/answers.md) | [Exercises 05 →](exercises.md)

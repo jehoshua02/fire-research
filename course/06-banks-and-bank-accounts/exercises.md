@@ -22,3 +22,7 @@ Which account should each amount go in — checking or savings? Explain why.
 ---
 
 **5.** A bank takes your $200 deposit and lends it to someone else at 8% interest. The bank pays you 2% interest. How much does the bank earn from lending your $200? How much do you earn? Why is this a fair (or unfair) deal?
+
+---
+
+[← Lesson 06](lesson.md) | [Answers 06 →](answers.md)

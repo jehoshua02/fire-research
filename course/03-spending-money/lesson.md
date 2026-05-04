@@ -83,3 +83,7 @@ This isn't about never buying a drink. It's about *knowing* that you're buying o
 - Spending falls into predictable categories: housing, food, transport, clothes, entertainment, health, tech
 - A budget is a plan for your money, not a punishment
 - Small daily purchases add up surprisingly fast
+
+---
+
+[← Answers 02](../02-earning-money/answers.md) | [Exercises 03 →](exercises.md)

@@ -50,3 +50,7 @@ Here's the thing: the earlier you start building toward FI, the earlier you hit 
 You don't need to have it all figured out now. But understanding what FI *is* means you can start making choices that point you in that direction — even small ones.
 
 Financial independence isn't about being rich. It's about having options. And options are freedom.
+
+---
+
+[← Answers 10](../10-taxes/answers.md) | [Exercises 11 →](exercises.md)

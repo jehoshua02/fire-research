@@ -19,3 +19,7 @@ It suggests that selling during a crash locks in your losses and causes you to m
 **5. Research question.**
 
 Answers will vary depending on when the student looks this up. As of recent data: VTI holds around 3,700+ U.S. companies with an expense ratio of 0.03%, and its 10-year average annual return has been roughly 11-13%. VOO holds ~500 companies at 0.03% with similar returns. The exact numbers are less important than the habit of looking them up — comparing fees and returns across funds is a core investing skill.
+
+---
+
+[← Exercises 15](exercises.md) | [Lesson 16 →](../16-tax-advantaged-accounts/lesson.md)

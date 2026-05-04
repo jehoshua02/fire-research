@@ -19,3 +19,7 @@
 - $200/month in groceries
 - $50/month on fast food
 - $30/month in random snacks
+
+---
+
+[← Lesson 03](lesson.md) | [Answers 03 →](answers.md)

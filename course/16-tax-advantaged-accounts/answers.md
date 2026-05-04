@@ -36,3 +36,7 @@ The employer match comes first because it's a 50-100% guaranteed instant return 
 **5. What they're missing.**
 
 In a regular taxable brokerage account, you owe taxes on dividends each year and capital gains taxes when you sell. In a Roth IRA, all of that is permanently tax-free. Over decades, this matters enormously. For example: $50,000 growing at 8%/year for 30 years becomes about $503,000. In a Roth IRA, all $503,000 is yours. In a taxable account, you'd owe taxes on the gains — potentially $70,000-$100,000+ depending on your bracket and how often you traded. Using tax-advantaged accounts doesn't require doing anything different with investments — it's the same index funds, just with a much better tax outcome.
+
+---
+
+[← Exercises 16](exercises.md) | [Lesson 17 →](../17-four-percent-rule/lesson.md)

@@ -44,3 +44,7 @@ Additional reasons (your own ideas could include):
 - Years of education mean years of not earning, so pay needs to eventually compensate for that
 - Surgeons have limited hours in a day but save very high-value outcomes — the market reflects that
 - The emotional and physical toll of the job
+
+---
+
+[← Exercises 02](exercises.md) | [Lesson 03 →](../03-spending-money/lesson.md)

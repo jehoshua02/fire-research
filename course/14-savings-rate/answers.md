@@ -31,3 +31,7 @@ Example: You currently earn $5,000/month and spend $4,000 (20% savings rate). Yo
 **5. Response to "income is all that matters."**
 
 High income doesn't guarantee a high savings rate — it's entirely possible to earn $200,000 and save almost nothing if your spending keeps pace with your income (this is called "lifestyle inflation"). A person earning $80,000 with a 50% savings rate saves $40,000/year. A person earning $200,000 with a 10% savings rate saves $20,000/year. The lower earner is building wealth twice as fast. Savings rate, not income, determines how quickly you approach FI.
+
+---
+
+[← Exercises 14](exercises.md) | [Lesson 15 →](../15-index-funds/lesson.md)
