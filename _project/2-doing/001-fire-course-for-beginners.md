@@ -31,7 +31,7 @@ Break the research into a series of short lessons for a 13-year-old with limited
   - Answers file: separate, with explanations (no spoilers)
 - Prerequisite lessons first (money, income, expenses, saving, interest)
 - Then FIRE-specific content building on foundations
-- Draw from existing research/ content
+- Draw from existing concepts/ and strategies/ content
 
 ## Verification
 
