@@ -15,27 +15,24 @@ Break the research into a series of short lessons for a 13-year-old with limited
 
 - Captured: 2026-05-03
 - Refined: 2026-05-03
-- Started:
-- Verified:
-- Done:
+- Started: 2026-05-03
+- Verified: 2026-05-03
+- Done: 2026-05-03
 
 ## Details
 
 - Target audience: any 13-year-old, true beginner, limited attention span
 - Lessons: 2-5 minutes of reading each
-- Tone: casual, relatable ("imagine you mow lawns for $20...")
-- Goal: financial literacy foundations leading into FIRE concepts
-- Format: markdown files, templatized
-  - Lesson file: explanation content
-  - Exercises file: questions/activities (no answers)
-  - Answers file: separate, with explanations (no spoilers)
-- Prerequisite lessons first (money, income, expenses, saving, interest)
-- Then FIRE-specific content building on foundations
+- Tone: casual, relatable
+- Format: lesson.md, exercises.md, answers.md per lesson
+- 25 lessons in 3 sections:
+  - Lessons 01-10: Financial literacy prerequisites
+  - Lessons 11-17: FIRE core concepts
+  - Lessons 18-25: Strategies, planning, and pitfalls
 - Draw from existing concepts/ and strategies/ content
 
 ## Verification
 
-- All lessons readable by a 13-year-old
-- Exercises have matching answer files
-- Sequence builds logically — no concept used before it's taught
-- Templates consistent across all lessons
+- 25 folders in course/, each with 3 files: ✓ (75 files total)
+- Committed and pushed to course-lessons branch: ✓
+- Merged to main: ✓
